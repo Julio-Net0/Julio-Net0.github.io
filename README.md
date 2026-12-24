@@ -6,11 +6,11 @@ Estudante de Sistemas de Informação na UFCI-MG, campus Varginha. Desenvolvo ap
 
 ## Projetos
 
-### [MineGame](https://github.com/Julio-Net0/MineGame)
+### [Itaoca](https://github.com/Julio-Net0/Itaoca)
 
 Engine voxel inspirada em Minecraft, escrita do zero em C17 com OpenGL e GLFW. O terreno é infinito e gerado durante o jogo, com biomas, cavernas e florestas. Várias threads geram os chunks, e as construções do jogador ficam salvas.
 
-[Baixar para Linux ou Windows](https://github.com/Julio-Net0/MineGame/releases/latest)
+[Baixar para Linux ou Windows](https://github.com/Julio-Net0/Itaoca/releases/latest)
 
 ### [Equinox Mobile](https://github.com/Julio-Net0/EquinoxSystemMobile)
 

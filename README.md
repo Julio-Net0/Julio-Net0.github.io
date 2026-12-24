@@ -33,7 +33,7 @@ Alguns dos sistemas detalhados no portfólio incluem:
 ## 👨‍💻 Sobre o Autor
 
 **Júlio Ignácio Miranda Neto**
-Estudante de Sistemas de Informação no CEFET-MG campus Varginha. Desenvolvedor apaixonado por descer ao baixo nível do hardware quando necessário e subir até a abstração de inteligência artificial para resolver problemas reais.
+Estudante de Sistemas de Informação no UFCI-MG campus Varginha. Desenvolvedor apaixonado por descer ao baixo nível do hardware quando necessário e subir até a abstração de inteligência artificial para resolver problemas reais.
 
 [LinkedIn](https://www.linkedin.com/in/júlio-neto-21990b2b4) | [GitHub](https://github.com/Julio-Net0)
 
